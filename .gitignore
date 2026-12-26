@@ -1,0 +1,13 @@
+/CCS/Debug/
+/CCS/Release/
+/CCS/.launches/
+/CCS/.settings/
+/Windows/bin/
+/Windows/obj/
+/Windows/.vs/
+*.user
+*.suo
+*.pdb
+*.obj
+*.out
+*.exe
